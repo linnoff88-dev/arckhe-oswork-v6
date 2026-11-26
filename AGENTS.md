@@ -1,10 +1,10 @@
 # OSWork v6 — ediçêo iniciante 30+ (formato-curso-v6)
 
-Curso estático INEMA.CLUB PRO sobre organizar o próprio ambiente de IA. Piloto do `formato-curso-v6`.
+Curso estático ARCKHÉ AI PRO sobre organizar o próprio ambiente de IA. Piloto do `formato-curso-v6`.
 Conteúdo convertido do `../oswork-v5` (que continua publicado e intocado). Nêo compartilha estado com ele
 (`<meta name="curso" content="oswork6">`).
 
-- **Conta e autoria:** `inematds <inematds@gmail.com>`, author e committer.
+- **Conta e autoria:** `linnoff88-dev <linnoff88-dev@gmail.com>`, author e committer.
 - **Profissões-alvo:** gestora e professor. Currículo de origem: `context/curriculo-v5.md`.
 
 ## Estrutura

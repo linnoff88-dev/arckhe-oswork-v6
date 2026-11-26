@@ -6,23 +6,23 @@
 </div>
 
 
-Curso do INEMA.CLUB PRO para quem jêÂ¡ usa um chat de IA de vez em quando e quer parar de improvisar.
+Curso do ARCKHÉ AI PRO para quem jêÂ¡ usa um chat de IA de vez em quando e quer parar de improvisar.
 Sete aulas de uns 15 minutos: pastas por assunto, ficha de orientaêÂ§êÂ£o, molde de pedido e rotina de conferêÂªncia.
 Sem instalar nada. Abra `landing.html` ou `curso.html#trilha` ê¢â¬â funciona offline e guarda o progresso no navegador.
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://www.inema.club/cursos/286-oswork-v6-pare-de-refazer-o-que-a-ia-te-devolve/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha deste curso](https://www.ARCKHÉ AI/cursos/286-oswork-v6-pare-de-refazer-o-que-a-ia-te-devolve/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/286-oswork-v6-pare-de-refazer-o-que-a-ia-te-devolve/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/286-oswork-v6-pare-de-refazer-o-que-a-ia-te-devolve/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 

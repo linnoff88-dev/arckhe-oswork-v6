@@ -1,32 +1,21 @@
-ï»¿# OSWork ê¢â¬â Organize seu ambiente de IA (ediêÂ§êÂ£o v6)
+[![arckhe-oswork-v6 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-oswork-v6/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# OSWork — Organize seu ambiente de IA (edição v6)
 
-
-Curso do ARCKHÉ AI PRO para quem jêÂ¡ usa um chat de IA de vez em quando e quer parar de improvisar.
-Sete aulas de uns 15 minutos: pastas por assunto, ficha de orientaêÂ§êÂ£o, molde de pedido e rotina de conferêÂªncia.
-Sem instalar nada. Abra `landing.html` ou `curso.html#trilha` ê¢â¬â funciona offline e guarda o progresso no navegador.
+Curso do ARCKHÉ AI para quem já usa um chat de IA de vez em quando e quer parar de improvisar.
+Sete aulas de uns 15 minutos: pastas por assunto, ficha de orientação, molde de pedido e rotina de conferência.
+Sem instalar nada. Abra `landing.html` ou `curso.html#trilha` — funciona offline e guarda o progresso no navegador.
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://www.ARCKHÉ AI/cursos/286-oswork-v6-pare-de-refazer-o-que-a-ia-te-devolve/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-oswork-v6/cursos/286-oswork-v6-pare-de-refazer-o-que-a-ia-te-devolve/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-oswork-v6/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-oswork-v6/cursos/)
 
-<!-- ARCKHÉ-backlink:v1 -->
+<!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/286-oswork-v6-pare-de-refazer-o-que-a-ia-te-devolve/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-oswork-v6/cursos/286-oswork-v6-pare-de-refazer-o-que-a-ia-te-devolve/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-oswork-v6/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-oswork-v6/cursos/)
+<!-- /arckhe-backlink:v1 -->

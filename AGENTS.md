@@ -1,6 +1,6 @@
 # OSWork v6 — ediçêo iniciante 30+ (formato-curso-v6)
 
-Curso estático ARCKHÉ AI PRO sobre organizar o próprio ambiente de IA. Piloto do `formato-curso-v6`.
+Curso estático ARCKHÉ AI sobre organizar o próprio ambiente de IA. Piloto do `formato-curso-v6`.
 Conteúdo convertido do `../oswork-v5` (que continua publicado e intocado). Nêo compartilha estado com ele
 (`<meta name="curso" content="oswork6">`).
 
